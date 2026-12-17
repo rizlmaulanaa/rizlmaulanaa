@@ -20,6 +20,7 @@ Small, focused tools for authorized security testing and lab work. No bloat, no 
 
 | Project | What it does |
 |---|---|
+| [notzy](https://github.com/rizlmaulanaa/notzy) | Windows Notepad for Linux: tabs, auto-saved unsaved notes, translucent blur on KDE Plasma |
 | [injectorz](https://github.com/rizlmaulanaa/injectorz) | Staged shellcode loader with persistence for Sliver C2 |
 | [url-mask](https://github.com/rizlmaulanaa/url-mask) | URL masking via `@` userinfo trick — phishing awareness |
 | [linux-user-tools](https://github.com/rizlmaulanaa/linux-user-tools) | Bulk Linux account create/delete helpers for workshops |
